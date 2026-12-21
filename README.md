@@ -1,2 +1,2 @@
 # FreeCodeCamp-Certified-Full-Stack-Developer-Projects
-All certification projects needed to obtain the Full-Stack Developer Certification on FreeCodeCamp.
+Some "Bonus" project labs that I found fun/interesting while obtaining the certification
